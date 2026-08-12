@@ -1,0 +1,17 @@
+# Power BI
+~$*.pbix
+*.pbix.tmp
+*.pbix.bak
+*.pbix.lock
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Outils locaux
+.claude/
+
+# Fichiers sources non publiés
+Code M/
+PPT BI .pptx
